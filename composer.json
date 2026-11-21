@@ -14,6 +14,9 @@
         }
     ],
     "require": {
+        "community-engineering/language-de_de": "*",
+        "community-engineering/language-nl_nl": "*",
+        "community-engineering/language-pl_pl": "*",
         "nebula/admin": "^1.0",
         "nebula/magento2-nft-stack": "^1.0",
         "nebula/module-product-label-nft": "^1.0",
