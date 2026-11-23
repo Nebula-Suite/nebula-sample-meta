@@ -20,7 +20,6 @@
         "nebula/admin": "^1.0",
         "nebula/magento2-nft-stack": "^1.0",
         "nebula/module-product-label-nft": "^1.0",
-        "nebula/module-seo": "^1.0",
         "nebula/sample-data": "self.version",
         "nebula/sample-theme": "self.version"
     }
