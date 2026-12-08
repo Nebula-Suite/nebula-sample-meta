@@ -19,7 +19,7 @@
         "community-engineering/language-pl_pl": "~0.0.43",
         "nebula/admin": "^1.0",
         "nebula/magento2-storefront-stack": "^1.0",
-        "nebula/module-product-label-nft": "^1.0",
+        "nebula/module-product-label-storefront": "^1.0",
         "nebula/sample-data": "self.version",
         "nebula/sample-theme": "self.version"
     }
